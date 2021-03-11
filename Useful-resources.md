@@ -1,0 +1,1 @@
+- [Daniel Cooks's `Awesome Bioinformatics` collection](https://github.com/danielecook/Awesome-Bioinformatics#sequence-alignment)
